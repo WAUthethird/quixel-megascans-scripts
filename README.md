@@ -1,8 +1,8 @@
 # Quixel Megascans Scripts
 A collection of Python scripts to facilitate downloading the *entire* [Quixel Megascans](https://quixel.com/) collection.
 
-# Update: January 1st, 2025
-The time has come, and you can no longer claim assets from Quixel, or claim all Quixel assets from Fab. I will at some point make a script to download Fab assets, but that is a ways off as they do not _yet_ have an official API. You can still use the scripts here to download assets from Quixel you've already claimed/bought, but if you don't have any claimed, you are unfortunately out of luck now.
+# Update: December 7, 2026
+Huh????? Quixel is [FREE again](https://quixel.com/news/update-megascans-are-going-free-again)?! What a strange and confusing world we live in. Unfortunately, they are only free insofar as Fab is concerned. I haven't had much time to dig into their API (if indeed they finally made one), so this repo is still obsolete. Perhaps I may make some new scripts. Not sure yet. There are definitely quite a few new assets to download!
 
 ## Requirements
 - **Python 3.12 or higher** (3.11 and prior do not work!)
